@@ -1,6 +1,6 @@
 # Reducing Home Loan Application Delays
 
-**Business analysis case study | Fictional retail bank | Azu Yi**
+**Business analysis case study | Fictional retail bank | Azura May Soe**
 
 ## Project overview
 
@@ -37,8 +37,11 @@ Validate the root-cause hypotheses and establish a pre-pilot baseline before ado
 
 | File | What it contains |
 | --- | --- |
-| [home-loan-intake-process-map.pdf](home-loan-intake-process-map.pdf) | Two swimlane maps covering the as-is and to-be workflows |
-| [home-loan-intake-case-study.pptx](home-loan-intake-case-study.pptx) | Five-slide, editable case study |
-| [home-loan-intake-project-report.docx](home-loan-intake-project-report.docx) | Full project overview, analysis, requirements, UAT cases, and pilot measures |
+| [Full project report](02.%20home-loan-intake-project-report) | Project overview, stakeholder needs, as-is and to-be process maps, root-cause analysis, business requirements, UAT cases, and pilot success measures |
+| [Five-slide case study](03.%20home-loan-intake-case-study.pdf) | A short overview of the intake problem, proposed workflow, UAT plan, and pilot measures |
 
-The separate requirements and UAT workbook contains the test-ready working tables. The full report also includes the requirements and UAT cases for readers viewing the project on its own.
+## About this case study
+
+I developed this portfolio case study using a fictional retail bank scenario. I mapped the current and proposed intake workflows and developed the business requirements, UAT cases, and pilot success measures.
+
+Please credit Azura May Soe and link to the original project when referencing this work. For permission to reproduce or adapt the materials, please contact me.
