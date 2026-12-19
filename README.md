@@ -37,7 +37,7 @@ Validate the root-cause hypotheses and establish a pre-pilot baseline before ado
 
 | File | What it contains |
 | --- | --- |
-| [Full project report](02.%20home-loan-intake-project-report) | Project overview, stakeholder needs, as-is and to-be process maps, root-cause analysis, business requirements, UAT cases, and pilot success measures |
+| [Full project report](02.%20home-loan-intake-project-report.pdf) | Project overview, stakeholder needs, as-is and to-be process maps, root-cause analysis, business requirements, UAT cases, and pilot success measures |
 | [Five-slide case study](03.%20home-loan-intake-case-study.pdf) | A short overview of the intake problem, proposed workflow, UAT plan, and pilot measures |
 
 ## About this case study
